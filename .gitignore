@@ -1,0 +1,17 @@
+# System
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Backups
+*.sql
+*.bak
+*.old
+
+# Dependencies
+vendor/
+node_modules/
+
+# Logs
+error_log

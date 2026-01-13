@@ -1,0 +1,7 @@
+STARTED SEEDING...
+🗑️ Cleared table: teachers
+🗑️ Cleared table: photostat_debts
+🗑️ Cleared table: debtors
+🗑️ Cleared table: general_debts
+✅ Seeded 128 Teachers (Synced across both modules).
+🎉 Done! Data is now perfectly clean and synced.

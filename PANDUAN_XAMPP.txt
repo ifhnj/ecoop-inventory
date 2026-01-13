@@ -1,0 +1,30 @@
+PANDUAN SETUP XAMPP (Cara Windows)
+=====================================
+
+ANTIGRAVITY NOTE: Folder XAMPP anda adalah 'xampp2'.
+
+1. Buka XAMPP Control Panel
+   - Tekan butang 'Start' pada 'Apache'.
+   - Tekan butang 'Start' pada 'MySQL'.
+   - Pastikan kedua-duanya berwarna hijau.
+
+2. Pindahkan Folder Folder Projek
+   - Pergi ke folder projek anda sekarang: `C:\ecoop-inventory`
+   - Copy (Salin) keseluruhan folder `ecoop-inventory` itu.
+   - Pergi ke folder XAMPP anda: `C:\xampp2\htdocs\`
+   - Paste (Tampal) di situ.
+   - Pastikan jadi begini: `C:\xampp2\htdocs\ecoop-inventory\`
+
+   *ATAU GUNAKAN SCRIPT 'Sync to XAMPP.bat' YANG SAYA DAH UPDATE.*
+
+3. Buka Browser (Chrome/Edge)
+   - Setup Database (Sekali lagi untuk pastikan DB wujud di XAMPP MySQL):
+     http://localhost/ecoop-inventory/update_schema.php
+   
+   - Login System:
+     http://localhost/ecoop-inventory/auth/login.php
+
+   Username: admin
+   Password: admin123
+
+Selamat Mencuba!

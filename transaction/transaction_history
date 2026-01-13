@@ -1,0 +1,15 @@
+<?php
+include '../includes/db.php';
+
+// Ambil history jualan
+$stmt = $conn->query("
+    SELECT s.sale_date, i.item_name, si.unit_price, si.quantity
+    FROM tblsales s
+    JOIN tblsale_items si ON s.sale_id = si.sale_id
+    JOIN tblinventory i ON si.item_id = i.item_id
+    ORDER BY s.sale_date DESC
+");
+$sales = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+// Return dalam format JSON
+echo json_encode($sales);

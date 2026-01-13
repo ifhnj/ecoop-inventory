@@ -1,0 +1,8 @@
+SUPPLIER CREDENTIALS:
+Pustaka Rakyat (M) Sdn Bhd | User: sup_pustakarak | Pass: Supplier123!
+Penerbitan Pelangi Sdn Bhd | User: sup_penerbitan | Pass: Supplier123!
+Cangih Apparels (Uniforms) | User: sup_cangihappa | Pass: Supplier123!
+Syarikat Alat Tulis Cemerlang | User: sup_syarikatal | Pass: Supplier123!
+Desa Mineral Water Sdn Bhd | User: sup_desaminera | Pass: Supplier123!
+Pembekal Tanda Nama Setia | User: sup_pembekalta | Pass: Supplier123!
+Pembekal Tanda Nama Ali Enterprise | User: sup_pembekalta1 | Pass: Supplier123!
